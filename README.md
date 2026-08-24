@@ -5,9 +5,9 @@ I found a raw dataset on Kaggle that tracks tech layoffs around the world. It wa
 
 # Part 1: How I Cleaned the Data
 
-A. Fixing Typos: The industry column had a lot of sloppy spelling mistakes. For example, some rows said 'transportation' and others said 'transportion'. I used UPDATE queries to fix them so they match.
-B. Cleaning up USState: For countries outside the US, the state column had 'non' written inside the cells. I changed all of those 'non' text words to actual NULL values so the database reads them as blank.
-C. Fixing the Date Column: The date column was imported as text, which meant I couldn't filter by year or month. I used the STR_TO_DATE function to fix the text pattern and then changed the column type to a real DATE.
+- Fixing Typos: The industry column had a lot of sloppy spelling mistakes. For example, some rows said 'transportation' and others said 'transportion'. I used UPDATE queries to fix them so they match.
+- Cleaning up USState: For countries outside the US, the state column had 'non' written inside the cells. I changed all of those 'non' text words to actual NULL values so the database reads them as blank.
+- Fixing the Date Column: The date column was imported as text, which meant I couldn't filter by year or month. I used the STR_TO_DATE function to fix the text pattern and then changed the column type to a real DATE.
 
 # Part 2: What I Found (My EDA Notes)
 
